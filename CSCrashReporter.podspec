@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
 s.name = 'CSCrashReporter'
-s.version = '1.0.1'
+s.version = '1.0.2'
 s.summary = 'CrashReporter used by Contentsquare'
 s.homepage = 'https://docs.contentsquare.com/ios'
 s.author = { 'Romain Bouic' => 'romain.bouic@contentsquare.com' }
@@ -26,6 +26,7 @@ LICENSE
 s.platform = :ios
 s.swift_version = '5.1'
 s.ios.deployment_target = '12.0'
+s.cocoapods_version = '>= 1.17.0'
 s.ios.vendored_frameworks = 'CSCrashReporter.xcframework'
-s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_CrashReporter/releases/download/1.0.1/CSCrashReporter.xcframework.zip' }
+s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_CrashReporter/releases/download/1.0.2/CSCrashReporter.xcframework.zip' }
 end
