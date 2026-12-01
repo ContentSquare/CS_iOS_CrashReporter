@@ -14,7 +14,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CSCrashReporter",
-            url: "https://github.com/ContentSquare/CS_iOS_CrashReporter/releases/download/1.0.2/CSCrashReporter.xcframework.zip",
-            checksum: "b15f3038bf3bc1c26deed71209b3f3810d38fc88d7107821cd3eecb71861e4bb")
+            url: "https://github.com/ContentSquare/CS_iOS_CrashReporter/releases/download/1.0.3/CSCrashReporter.xcframework.zip",
+            checksum: "5608f9747f79d7a2788d89de6c0da806888506fc182a569cc1bcb2c5de74635f")
     ]
 )
