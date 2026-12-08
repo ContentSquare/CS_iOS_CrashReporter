@@ -27,5 +27,5 @@ s.platform = :ios
 s.swift_version = '5.1'
 s.ios.deployment_target = '12.0'
 s.ios.vendored_frameworks = 'CSCrashReporter.xcframework'
-s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_CrashReporter/releases/download/1.0.3/CSCrashReporter.xcframework.zip' }
+s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_CrashReporter/releases/download/1.0.3/CSCrashReporter.xcframework.zip', :sha256 => '5608f9747f79d7a2788d89de6c0da806888506fc182a569cc1bcb2c5de74635f' }
 end
